@@ -5,7 +5,6 @@
 </div>
 
 - 🔭 Currently working on **my master's degree in Media Informatics**
-- 📫 Reach me at **[sbenedict@gmx.de](mailto:sbenedict@gmx.de)**
 
 
 
