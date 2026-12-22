@@ -10,13 +10,13 @@
 
 
 <p>
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=simon-ami&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=simon-ami&layout=compact&langs_count=6&theme=transparent&hide_border=true" alt="Most Used Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=simonbenedict&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=simonbenedict&layout=compact&langs_count=6&theme=transparent&hide_border=true" alt="Most Used Languages" />
 </p>
 
 <p>
-  <img src="https://streak-stats.demolab.com/?user=simon-ami&theme=transparent&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=simonbenedict&theme=transparent&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<a href="https://github.com/sponsors/simon-ami"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Sponsor-GitHub-21262d?style=for-the-badge&labelColor=161b22&logo=githubsponsors&logoColor=ea4aaa" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Sponsor-GitHub-eaeef2?style=for-the-badge&labelColor=f6f8fa&logo=githubsponsors&logoColor=bf3989" /><img alt="GitHub Sponsors" src="https://img.shields.io/badge/Sponsor-GitHub-eaeef2?style=for-the-badge&labelColor=f6f8fa&logo=githubsponsors&logoColor=bf3989" /></picture></a>
-<a href="https://ko-fi.com/simonami"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Support-Ko--fi-21262d?style=for-the-badge&labelColor=161b22&logo=kofi&logoColor=7aa2f7" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Support-Ko--fi-eaeef2?style=for-the-badge&labelColor=f6f8fa&logo=kofi&logoColor=0969da" /><img alt="Ko-fi" src="https://img.shields.io/badge/Support-Ko--fi-eaeef2?style=for-the-badge&labelColor=f6f8fa&logo=kofi&logoColor=0969da" /></picture></a>
+<a href="https://github.com/sponsors/simonbenedict"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Sponsor-GitHub-21262d?style=for-the-badge&labelColor=161b22&logo=githubsponsors&logoColor=ea4aaa" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Sponsor-GitHub-eaeef2?style=for-the-badge&labelColor=f6f8fa&logo=githubsponsors&logoColor=bf3989" /><img alt="GitHub Sponsors" src="https://img.shields.io/badge/Sponsor-GitHub-eaeef2?style=for-the-badge&labelColor=f6f8fa&logo=githubsponsors&logoColor=bf3989" /></picture></a>
+<a href="https://ko-fi.com/simonbenedict"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Support-Ko--fi-21262d?style=for-the-badge&labelColor=161b22&logo=kofi&logoColor=7aa2f7" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Support-Ko--fi-eaeef2?style=for-the-badge&labelColor=f6f8fa&logo=kofi&logoColor=0969da" /><img alt="Ko-fi" src="https://img.shields.io/badge/Support-Ko--fi-eaeef2?style=for-the-badge&labelColor=f6f8fa&logo=kofi&logoColor=0969da" /></picture></a>
